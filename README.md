@@ -27,7 +27,7 @@ Today, I'm focusing on adding formation to the front page - what it's about, wha
 
 I've added a small test disclaimer on the front page footer about legal things, I plan on finishing that after I get the main content on here.
 
-I've changed the footer to fit-content so that I could prevent the issue of my footer clipping into my header. I've settled on keeping the purple and black background on every slide, but I may use dropdown menus for the subpages instead of only navigation bars.
+I've changed the body to fit-content so that I could prevent the issue of my footer clipping into my header. I've settled on keeping the purple and black background on every slide, but I may use dropdown menus for the subpages instead of only navigation bars.
 
 Another issue I encountered was positioning the thinking image adjecent to the starting text, so I have used a class and flex display to try to move the image around easier (I didn't want to flood my code with tons of positioning elements)
 
