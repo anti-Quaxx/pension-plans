@@ -1,26 +1,33 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>About Pensions</title>
+    <title>About Pensions (UK)</title>
     <link rel="icon" type="image/x-icon" href="stonks.png">
 <style>
     body {
         background:linear-gradient(to top, rgb(34, 12, 56), black);
         background-repeat:no-repeat;
-        height: 1000px;
+        color:white;
+        font-family:monospace;
+        min-height:fit-content;
+        margin:0px;
+        padding:0px;
+        flex:1;
     }
 
     header {
         color:white;
         font-family:monospace;
         font-weight:900;
-        font-size:35px;
+        font-size:50px;
         text-align:center;
         padding:20px;
         font-style:italic;
         text-decoration:underline;
     }
-
+    #Title {
+        text-shadow:2px 2px 2px rgb(142, 11, 178);
+    }
     ul {
         list-style-type: none;
         padding:0;
@@ -32,6 +39,8 @@
         margin-left:3px;
         margin-right:3px;
         text-align:match-parent;
+        justify-content:center;
+        align-items:center;
     }
     ul li a {
         display:block;
@@ -41,23 +50,88 @@
         font-family:monospace;
         font-weight:800;
         font-size:20px;
+        transition:0.2s;
     }
+ul li a span {
+    display:inline-block;
+    transition:0.2s;
+}
+
     ul li a:hover {
         background-color:rgb(34, 12, 56);
     }
+ul li a span:hover {
+    transform:scale(1.03);
+}
+footer {
+    padding:30px;
+    background-color:black;
+    color:white;
+    margin-top:auto;
+    padding:40px;
+}
+#welcome {
+color:white;
+font-size:30px;
+text-decoration:underline;
+text-shadow:2px 2px 2px rgb(142, 11, 178);
+margin-left:30px;
+}
+#p1 {
+margin-left:30px;
+font-size:20px;
+}
+.firstPara {
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:40px;
+}
+.firstPara img {
+    border-radius:10px;
+    height:250px;
+    width:auto;
+    margin-right:130px;
+    margin-top:20px;
+}
+.disclaimers {
+    font-size:7px;
+}
 </style>
 </head>
 <body>
-<header>All About Pensions: Stage 1</header>
+<header id="Title">All About Pensions: Stage 1</header>
 
 <nav><ul>
-<li><a href="lifeExpectancy.html">Life Expectancy</a></li>
-<li><a href="compoundinterest.html">Compound Interest</a></li>
-<li><a href="typesofpensions.html">Types of Pensions</a></li>
-<li><a href="inflation.html">Inflation</a></li>
-<li><a href="presentvalues.html">Present Values</a></li>
-<li><a href="employersprovidepensions.html">Why do Employers give Pensions?</a></li>
+<li><a href="lifeExpectancy.html"><span>Life Expectancy</span></a></li>
+<li><a href="compoundinterest.html"><span>Compound Interest</span></a></li>
+<li><a href="typesofpensions.html"><span>Types of Pensions</span></a></li>
+<li><a href="inflation.html"><span>Inflation</span></a></li>
+<li><a href="presentvalues.html"><span>Present Values</span></a></li>
+<li><a href="employersprovidepensions.html"><span>Why do Employers give Pensions?</span></a></li>
 </ul></nav>
 
+<div class="firstPara">
+    <div class="firstText">
+    <h2 id="welcome">Welcome to All About Pensions!</h2>
+
+    <p id="p1">This website has been created independantly
+        to answer the question:<br><br>
+        <strong>"How much does increasing life expectancy cost pension schemes?"</strong><br><br>
+        As you explore Part 1, you'll see summaries of key concepts that<br> we'll eventually build upon in Part 2.<br>
+    </p>
+    </div>
+    <img src="https://www.bing.com/th/id/OIP.jyyNnJEMLTH9o5VENnNhPQHaE8?w=216&h=152&c=8&rs=1&qlt=90&o=6&dpr=2&pid=ImgAns&rm=2">
+</div>
+
+<footer>Created independantly by Natasha John, supported by Leeds Mathematics School.<br>
+    Research compiled and obtained by Chloe Thomson, Jakob Brzezinski, Nahom Kifle, and Natasha John.<br><br>
+    <div class="disclaimers">
+        Any and all information compiled is used for general educational, informative purposes only.<br>
+        Any information provided should not be treated as personalised financial or legal advice.<br>
+        We take reasonable effort to ensure that our information is up to date. <br>
+        However, government policies, tax rules, laws regarding pensions, and allowances<br>
+        may be subject to change over time.
+</div></footer>
 </body>
 </html>
